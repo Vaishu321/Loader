@@ -7,7 +7,7 @@ div {
     position: relative;
     top: 50vh;
     left: 50vw;
-    animation: spinLoader 1s linear 1ms infinite ;
+    animation: spinLoader 1s ease-in-out 1ms infinite ;
 }
 @keyframes spinLoader{
     from {
